@@ -42,3 +42,9 @@ updates:
         versions: [">=2.0.0"]
       - dependency-name: "uuid"
         versions: [">=12.0.0"]
+      - dependency-name: "@babel/core"
+        versions: [">=8.0.0"]
+      - dependency-name: "@babel/preset-env"
+        versions: [">=8.0.0"]
+      - dependency-name: "@babel/preset-react"
+        versions: [">=8.0.0"]
