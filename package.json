@@ -27,7 +27,7 @@
     "word-wrap": "^1.2.5",
     "semver": "^7.5.2",
     "form-data": "^4.0.6",
-    "postcss": "^8.5.34"
+    "postcss": "^8.5.35"
   },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
@@ -56,8 +56,8 @@
     "jsonschema": "^1.4.1",
     "lodash": "^4.18.1",
     "loglevel": "^1.8.1",
-    "postcss": "^8.5.34",
-    "prettier": "^3.10.2",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
     "react": "^18.2.0",
     "react-countdown-circle-timer": "^3.2.1",
     "react-data-table-component": "^7.7.1",
@@ -82,7 +82,7 @@
     "yup": "^1.7.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
+    "@babel/core": "^7.29.19",
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
     "@babel/preset-env": "^7.29.17",
     "@babel/preset-react": "^7.29.17",
@@ -108,7 +108,7 @@
     "react-error-overlay": "6.1.0",
     "react-test-renderer": "^18.2.0",
     "redux-mock-store": "^1.5.4",
-    "vite": "^8.4.2",
+    "vite": "^8.4.3",
     "vite-plugin-svgr": "^5.2.0"
   },
   "browserslist": {
