@@ -1,11 +1,5 @@
 #!/bin/bash
-JSON_LOG_FORMATTER="$HOME/logging/json-log.awk"
-if ! awk -f "$JSON_LOG_FORMATTER" </dev/null 2>/dev/null; then
-  printf '%s\n' '{"level":"error","message":"Unable to initialize JSON logging"}' >&2
-  exit 1
-fi
-exec 2> >(awk -v level=error -f "$JSON_LOG_FORMATTER" >&2)
-echo "Creating Config" | awk -v level=info -f "$JSON_LOG_FORMATTER"
+echo "Creating Config"
 
 # Recreate config file
 rm -rf ./env-config.js
@@ -39,5 +33,5 @@ sed -i "s|<base href=\"/\">|<base href=\"$BASE_HREF\">|g" ./build/error404.html
 if [ "$BASE_PATH" != "/" ] && [ -n "$BASE_PATH" ]; then
     PATH_DIR="${BASE_PATH#/}"
     ln -sf . "./build/$PATH_DIR"
-    echo "Created symlink: build/$PATH_DIR -> build/" | awk -v level=info -f "$JSON_LOG_FORMATTER"
+    echo "Created symlink: build/$PATH_DIR -> build/"
 fi
