@@ -4917,14 +4917,14 @@ html-escaper@^2.0.0:
   resolved "https://registry.yarnpkg.com/html-escaper/-/html-escaper-2.0.2.tgz#dfd60027da36a36dfcbe236262c00a5822681453"
   integrity sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg==
 
-html-react-parser@^6.1.13:
-  version "6.1.13"
-  resolved "https://registry.yarnpkg.com/html-react-parser/-/html-react-parser-6.1.13.tgz#7af944746c1cad605a9fe93fe78cb8ef099dfb2c"
-  integrity sha512-xCqdCGNllwmftUSbWwFOQVnZPa0b1pWJdypK/xqoGdnIyQ0RCQ+7TI+MkY7fQle7WMeuQFXQeVJfwVRdzbgqmA==
+html-react-parser@^6.1.14:
+  version "6.1.14"
+  resolved "https://registry.yarnpkg.com/html-react-parser/-/html-react-parser-6.1.14.tgz#f338b65a94e039c1daa62d96f12263962ca758e6"
+  integrity sha512-eJjfnkk/c/UWUH4umPAjUOE/luTnqR9rU4LhKQqfPEmLfZtp7twPGD5VUv6lUG79NH9Iigz8Qe/AQUtT9xjxWw==
   dependencies:
     domhandler "6.0.1"
     html-dom-parser "8.1.0"
-    react-property "2.0.2"
+    react-property "2.1.1"
     style-to-js "2.0.2"
 
 htmlparser2@12.0.0:
@@ -7556,10 +7556,10 @@ react-popper@^2.3.0:
     react-fast-compare "^3.0.1"
     warning "^4.0.2"
 
-react-property@2.0.2:
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/react-property/-/react-property-2.0.2.tgz#d5ac9e244cef564880a610bc8d868bd6f60fdda6"
-  integrity sha512-+PbtI3VuDV0l6CleQMsx2gtK0JZbZKbpdu5ynr+lbsuvtmgbNcS3VM0tuY2QjFNOcWxvXeHjDpy42RO+4U2rug==
+react-property@2.1.1:
+  version "2.1.1"
+  resolved "https://registry.yarnpkg.com/react-property/-/react-property-2.1.1.tgz#d8dce63860b7702e370522e58c85cdf1b197d0d7"
+  integrity sha512-6jKFM5DItIkDillqRUb9Re9sTrOtQ6Qx/lRwI6fY3oYvlhWr2jvzluHY4Kc7/KOeThHTIfZZ25XCmMrz8VgzmQ==
 
 react-redux@^8.0.7:
   version "8.1.3"
